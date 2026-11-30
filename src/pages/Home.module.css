@@ -1,0 +1,31 @@
+.pagina {
+  max-width: 860px;
+  margin: 50px auto;
+  padding: 0 24px;
+}
+
+.titulo {
+  font-size: 28px;
+  margin-bottom: 14px;
+  color: #111111;
+}
+
+.descricao {
+  font-size: 16px;
+  color: #444444;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.botao {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid #222222;
+  color: #222222;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.botao:hover {
+  background-color: #f4f4f4;
+}

@@ -1,0 +1,29 @@
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.nomeSite {
+  font-size: 18px;
+  font-weight: bold;
+  color: #111111;
+}
+
+.menu {
+  display: flex;
+  gap: 22px;
+}
+
+.itemMenu {
+  text-decoration: none;
+  color: #444444;
+  font-size: 15px;
+}
+
+.itemMenu:hover {
+  color: #000000;
+  text-decoration: underline;
+}
